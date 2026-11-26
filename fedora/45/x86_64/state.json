@@ -1,0 +1,11 @@
+{
+ "channels": {
+  "stable": [],
+  "testing": []
+ },
+ "files": {},
+ "format": 1,
+ "pool": "https://github.com/Yves0112/paura-packages/releases/download/fedora-45-x86_64",
+ "retired": {},
+ "sources": {}
+}

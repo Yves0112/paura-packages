@@ -1,0 +1,26 @@
+# Pāura's own packages, from Pāura's package home (packaging/repo/README.md). Every package and
+# the repository's metadata are signed with Pāura's package key, fingerprint
+# 19A8 4984 ACC5 5B64 86BF 60C3 79E6 612A E917 40E7
+# Stable is on; testing gets each night's build (Settings › Updates switches between them).
+# On Pāura's system image these packages come with the image: this is for packages layered on it
+# and for Fedora installs that add Pāura with dnf.
+
+[paura]
+name=Pāura
+baseurl=https://yves0112.github.io/paura-packages/fedora/$releasever/$basearch/stable/
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://yves0112.github.io/paura-packages/RPM-GPG-KEY-paura
+skip_if_unavailable=True
+metadata_expire=6h
+
+[paura-testing]
+name=Pāura (testing)
+baseurl=https://yves0112.github.io/paura-packages/fedora/$releasever/$basearch/testing/
+enabled=0
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://yves0112.github.io/paura-packages/RPM-GPG-KEY-paura
+skip_if_unavailable=True
+metadata_expire=6h
